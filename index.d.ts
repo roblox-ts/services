@@ -1,3 +1,4 @@
+export declare const AdService: AdService;
 export declare const AnalyticsService: AnalyticsService;
 export declare const AnimationClipProvider: AnimationClipProvider;
 export declare const AssetService: AssetService;

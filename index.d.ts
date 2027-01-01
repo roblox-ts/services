@@ -37,6 +37,7 @@ export declare const PhysicsService: PhysicsService;
 export declare const Players: Players;
 export declare const PolicyService: PolicyService;
 export declare const ProximityPromptService: ProximityPromptService;
+export declare const ReflectionService: ReflectionService;
 export declare const ReplicatedFirst: ReplicatedFirst;
 export declare const ReplicatedStorage: ReplicatedStorage;
 export declare const RunService: RunService;
